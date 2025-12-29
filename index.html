@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHMAIL.IO | 个人作品集</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; background-color: #000; color: #fff; overflow-hidden; }
+
+        /* 全屏背景图 */
+        .hero {
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        url('https://images.unsplash.com/photo-1493119508027-2b584f234d6c?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        /* 导航栏 */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 30px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+        .logo { font-size: 1.2rem; font-weight: bold; letter-spacing: 4px; }
+        .nav-links a { color: #fff; text-decoration: none; margin-left: 30px; font-size: 0.9rem; letter-spacing: 1px; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover { opacity: 1; }
+
+        /* 主文字区域 */
+        .content h1 {
+            font-size: 4rem;
+            font-weight: 200;
+            letter-spacing: 15px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            animation: fadeInUp 1.5s ease;
+        }
+        .content p {
+            font-size: 1.1rem;
+            letter-spacing: 5px;
+            opacity: 0.7;
+            animation: fadeInUp 2s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SHMAIL.IO</div>
+        <div class="nav-links">
+            <a href="#">WORKS</a>
+            <a href="#">JOURNAL</a>
+            <a href="#">ABOUT</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="content">
+            <h1>静 谧 视 界</h1>
+            <p>捕捉光影间的叙事碎片</p>
+        </div>
+    </section>
+
+</body>
+</html>
